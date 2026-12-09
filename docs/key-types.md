@@ -74,8 +74,8 @@ $jwtKey = \ByJG\JwtWrapper\JwtOpenSSLKey::getInstance($privateKeyString, $public
 You can generate an RSA key pair using the following commands:
 
 ```bash title="Generate RSA Key Pair"
-# Generate private key
-ssh-keygen -t rsa -C "Jwt RSA Key" -b 2048 -f private.pem
+# Generate private key (-m PEM: without it ssh-keygen writes the OpenSSH format, which OpenSSL cannot read)
+ssh-keygen -t rsa -m PEM -C "Jwt RSA Key" -b 2048 -f private.pem
 
 # Extract public key
 openssl rsa -in private.pem -outform PEM -pubout -out public.pem
