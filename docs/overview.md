@@ -18,7 +18,7 @@ This library provides an abstraction layer over the Firebase JWT library with th
 
 ## Requirements
 
-- PHP 8.3 or higher
+- PHP 8.3, 8.4, 8.5 or 8.6
 - Firebase JWT library
 - OpenSSL extension
 
